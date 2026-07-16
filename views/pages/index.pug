@@ -1,0 +1,16 @@
+doctype html
+html(lang = 'en')
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Trang chủ
+    link(rel = 'stylesheet' href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css')
+    script(src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4")
+    link(rel = 'stylesheet' href = 'assets/css/style.css')
+    include ../partials/tailwind-theme.pug
+    //Không phải mixin, thì chúng ta include thẳng vào đây, còn nếu mixin thì include vào
+    //đầu file, rồi gọi mixin ở đây. 
+
+  body
+    h1(class="text-[50px] 2xl:text-red-600 xl:text-green-700 lg:text-orange-300 md:text-blue-200 sm:text-purple-100 text-yellow-300") Hello world!
+    
