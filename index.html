@@ -17,10 +17,90 @@
     --breakpoint-2xl: 1200px;
   }
 </style>
-    <!--Không phải mixin, thì chúng ta include thẳng vào đây, còn nếu mixin thì include vào-->
-    <!--đầu file, rồi gọi mixin ở đây. -->
   </head>
   <body>
-    <h1 class="text-[50px] 2xl:text-red-600 xl:text-green-700 lg:text-orange-300 md:text-blue-200 sm:text-purple-100 text-yellow-300">Hello world!</h1>
+    <!--Header-->
+    <div class="bg-[#000071] py-[15px]">
+      <div class="contain"> 
+        <div class="flex justify-between items-center"><a class="font-[800] text-[20px] sm:text-[28px] text-white flex-1 lg:flex-0" href="">28.ITJobs</a>
+          <nav class="menu lg:block hidden">
+            <ul>
+              <li> <a href="">Việc Làm IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Việc làm IT theo kỹ năng</a><i class="fa-solid fa-angle-right"></i>
+                    <ul>
+                      <li><a href="">ReactJS</a></li>
+                      <li><a href="">NodeJS</a></li>
+                      <li><a href="">Javascript</a></li>
+                      <li><a href="">HTML5</a></li>
+                      <li><a href="">CSS3</a></li>
+                    </ul>
+                    <li> <a href="">Việc làm IT theo công ty</a><i class="fa-solid fa-angle-right"></i></li>
+                    <li> <a href="">Việc làm IT theo thành phố</a><i class="fa-solid fa-angle-right"></i></li>
+                  </li>
+                </ul>
+              </li>
+              <li> <a href="">Top Công Ty IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">FPT Software </a></li>
+                  <li><a href="">Techcombank</a></li>
+                  <li><a href="">MB Bank</a></li>
+                </ul>
+              </li>
+              <li> <a href="">Nhà Tuyển Dụng </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Đăng Nhập</a></li>
+                  <li><a href="">Đăng Ký</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+          <div class="font-[600] sm:text-[16px] text-[12px] text-white flex gap-[5px]"><a href="">Đăng Nhập </a><span>/ </span><a href="">Đăng Ký</a></div>
+          <button class="text-white lg:hidden text-[22px] ml-[12px]"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </div>
+    <!--End Header-->
+    <!-- Section 1-->
+    <div class="bg-[#000065] py-[60px]">
+      <div class="contain"> 
+        <h1 class="font-[700] text-[28px] text-white text-center mb-[30px]">887 Việc làm IT cho Developer "Chất"</h1>
+        <form class="flex gap-x-[15px] md:flex-nowrap flex-wrap gap-y-[12px]">
+          <select class="w-full md:w-[240px] h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]">
+            <option value="">Hà Nội</option>
+            <option value="">Đà Nẵng</option>
+            <option value="">Hồ Chí Minh</option>
+          </select>
+          <input class="flex-1 h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]" type="text" placeholder="Nhập từ khoá...">
+          <button class="w-full md:w-[240px] h-[56px] rounded-[4px] bg-[#0088FF] text-[16px] font-[500] text-white flex justify-center items-center cursor-pointer gap-[10px]">
+             <i class="fa-solid fa-magnifying-glass text-[20px]"></i> Tìm Kiếm</button>
+        </form>
+        <div class="mt-[38px] sm:mt-[30px] flex gap-[12px] items-center flex-wrap">
+          <div class="text-[#DEDEDE] text-[16px] font-[500]">Mọi người đang tìm kiếm:</div>
+          <div class="flex gap-[10px] flex-wrap"> <a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">ReactJS</a><a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">Javascript</a><a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">NodeJS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End section 1-->
+    <!--Section 2-->
+    <div class="py-[60px]">
+      <div class="contain"> 
+        <h2 class="font-[700] text-[28px] text-[#121212] text-center mb-[30px]">Nhà tuyển dụng hàng đầu</h2>
+        <div class="grid grid-cols-3 gap-[20px]">
+          <div class="card-item"><img class="inner-bg" src="assets/images/bg-card.png"><a class="inner-box" href="">
+              <div class="px-[16px] pt-[32px] pb-[24px]">
+                <div class="inner-image"><img src="assets/images/demo/demo-1.png"></div>
+                <h3 class="font-[700] text-[18px] text-[#121212] text-center line-clamp-2 ">LG Electronics Development Vietnam (LGEDV)</h3>
+              </div>
+              <div class="bg-[#F7F7F7] flex justify-between items-center px-[16px] py-[12px]">
+                <div class="font-[400] text-[14px] text-[#414042]">Ho Chi Minh</div>
+                <div class="font-[400] text-[14px] text-[#121212]">
+                   <i class="fa-solid fa-user-tie text-[#000096] text-[16px] mr-[6px]"></i> 5 Việc làm</div>
+              </div></a></div>
+        </div>
+      </div>
+    </div>
+    <!--End section 2-->
   </body>
 </html>
