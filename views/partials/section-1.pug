@@ -1,0 +1,23 @@
+include ../mixins/tag.pug
+
+// Section 1
+div(class = "bg-[#000065] py-[60px]")
+  .contain 
+    h1(class = "font-[700] text-[28px] text-white text-center mb-[30px]") 887 Việc làm IT cho Developer "Chất"
+    form(class = "flex gap-x-[15px] md:flex-nowrap flex-wrap gap-y-[12px]")
+      select(class = "w-full md:w-[240px] h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]" )
+        option(value="") Hà Nội
+        option(value="") Đà Nẵng
+        option(value="") Hồ Chí Minh
+
+      input(class = "flex-1 h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]" type = "text" placeholder = "Nhập từ khoá...") 
+      button(class = "w-full md:w-[240px] h-[56px] rounded-[4px] bg-[#0088FF] text-[16px] font-[500] text-white flex justify-center items-center cursor-pointer gap-[10px]") 
+        <i class="fa-solid fa-magnifying-glass text-[20px]"></i> Tìm Kiếm
+    
+    div(class = "mt-[38px] sm:mt-[30px] flex gap-[12px] items-center flex-wrap")
+      div(class = "text-[#DEDEDE] text-[16px] font-[500]") Mọi người đang tìm kiếm:
+      div(class = "flex gap-[10px] flex-wrap") 
+        +tag-1("ReactJS", "")
+        +tag-1("Javascript", "")
+        +tag-1("NodeJS", "")
+// End section 1

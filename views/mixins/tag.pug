@@ -1,2 +1,16 @@
 mixin tag-1(name, link)
   a(href = "link" class = "text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]") #{name}
+
+mixin tag-2(icon, name, className)
+  div(class= `font-[400] text-[14px] text-[#121212] text-center mb-[6px] ${className}`)
+    i(class=`${icon} mr-[4px]`)
+    | #{name} 
+    //- Phải để thế này không thể viết cùng dòng được vì i không phải div mà span
+
+mixin tag-3(name)
+  div(class = "border-[1px] border-[#DEDEDE] rounded-[20px] py-[6px] px-[16px] font-[400] text-[12px] text-[#414042]") #{name}
+
+mixin tag-4(text1, text2)
+  div(class = "flex justify-between")
+    div(class = "font-[400] text-[16px] text-[#A6A6A6]") #{text1}
+    div(class = "font-[400] text-[16px] text-[#121212]") #{text2}

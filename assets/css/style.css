@@ -4,6 +4,9 @@
     font-family: "Lexend", sans-serif;
 }
 
+html{
+    scroll-behavior: smooth;
+}
 /* Contain */
 /* Tìm khối nào dễ tính chiều rộng nhất để tìm chiều rộng của container */
 /* Laptop cỡ to */
@@ -117,7 +120,6 @@
 }
 
 .card-item .inner-image{
-    width : 160px;
     box-shadow: 0px 4px 24px 0px #0000001F;
     background-color : white;
     border-radius : 8px;
@@ -132,4 +134,5 @@
     height : 100%;
     object-fit : contain;
 }
+
 /* End card item */

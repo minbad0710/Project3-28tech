@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kết quả tìm kiếm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style type="text/tailwindcss">
+  @theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1200px;
+  }
+</style>
+  </head>
+  <body>
+    <!--Header-->
+    <header class="bg-[#000071] py-[15px]">
+      <div class="contain"> 
+        <div class="flex justify-between items-center"><a class="font-[800] text-[20px] sm:text-[28px] text-white flex-1 lg:flex-0" href="">28.ITJobs</a>
+          <nav class="menu lg:block hidden">
+            <ul>
+              <li> <a href="">Việc Làm IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Việc làm IT theo kỹ năng</a><i class="fa-solid fa-angle-right"></i>
+                    <ul>
+                      <li><a href="">ReactJS</a></li>
+                      <li><a href="">NodeJS</a></li>
+                      <li><a href="">Javascript</a></li>
+                      <li><a href="">HTML5</a></li>
+                      <li><a href="">CSS3</a></li>
+                    </ul>
+                    <li> <a href="">Việc làm IT theo công ty</a><i class="fa-solid fa-angle-right"></i></li>
+                    <li> <a href="">Việc làm IT theo thành phố</a><i class="fa-solid fa-angle-right"></i></li>
+                  </li>
+                </ul>
+              </li>
+              <li> <a href="">Top Công Ty IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">FPT Software </a></li>
+                  <li><a href="">Techcombank</a></li>
+                  <li><a href="">MB Bank</a></li>
+                </ul>
+              </li>
+              <li> <a href="">Nhà Tuyển Dụng </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Đăng Nhập</a></li>
+                  <li><a href="">Đăng Ký</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+          <div class="font-[600] sm:text-[16px] text-[12px] text-white flex gap-[5px]"><a href="">Đăng Nhập </a><span>/ </span><a href="">Đăng Ký</a></div>
+          <button class="text-white lg:hidden text-[22px] ml-[12px]"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+    <!--End Header-->
+    <!--Section 1-->
+    <!-- Section 1-->
+    <div class="bg-[#000065] py-[60px]">
+      <div class="contain"> 
+        <h1 class="font-[700] text-[28px] text-white text-center mb-[30px]">887 Việc làm IT cho Developer "Chất"</h1>
+        <form class="flex gap-x-[15px] md:flex-nowrap flex-wrap gap-y-[12px]">
+          <select class="w-full md:w-[240px] h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]">
+            <option value="">Hà Nội</option>
+            <option value="">Đà Nẵng</option>
+            <option value="">Hồ Chí Minh</option>
+          </select>
+          <input class="flex-1 h-[56px] rounded-[4px] bg-white text-[16px] font-[500] text-[#121212] px-[20px]" type="text" placeholder="Nhập từ khoá...">
+          <button class="w-full md:w-[240px] h-[56px] rounded-[4px] bg-[#0088FF] text-[16px] font-[500] text-white flex justify-center items-center cursor-pointer gap-[10px]">
+             <i class="fa-solid fa-magnifying-glass text-[20px]"></i> Tìm Kiếm</button>
+        </form>
+        <div class="mt-[38px] sm:mt-[30px] flex gap-[12px] items-center flex-wrap">
+          <div class="text-[#DEDEDE] text-[16px] font-[500]">Mọi người đang tìm kiếm:</div>
+          <div class="flex gap-[10px] flex-wrap"> <a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">ReactJS</a><a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">Javascript</a><a class="text-[16px] text-[#DEDEDE] hover:text-white font-[500] bg-[#121212] hover:bg-[#414042] border-[1px] border-[#414042] py-[8px] px-[22px] rounded-[20px]" href="link">NodeJS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End section 1-->
+    <div class="py-[60px]">
+      <div class="contain"> 
+        <h2 class="font-[700] text-[28px] text-[#121212] mb-[30px]">76 việc làm <span class = "text-[#0088FF]">reactjs</span></h2>
+        <div class="flex flex-wrap gap-[12px] mb-[30px] rounded-[8px] bg-[#FFFFFF] py-[10px] px-[20px]" style="box-shadow: 0px 4px 20px 0px #0000000F;">
+          <select class="rounded-[20px] border border-[#DEDEDE] font-[400] text-[16px] text-[#414042] px-[18px] py-[8px]">
+            <option value="">Cấp bậc</option>
+            <option value="">Intern</option>
+            <option value="">Fresher</option>
+            <option value="">Junior</option>
+            <option value="">Middle</option>
+            <option value="">Senior</option>
+            <option value="">Manager</option>
+          </select>
+          <select class="rounded-[20px] border border-[#DEDEDE] font-[400] text-[16px] text-[#414042] px-[18px] py-[8px]">
+            <option value="">Hình thức làm việc</option>
+            <option value="">Tại công ty</option>
+            <option value="">Từ xa</option>
+            <option value="">Linh hoạt</option>
+          </select>
+        </div>
+        <div class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[20px] mb-[30px]">
+          <div class="card-item"><img class="inner-bg" src="assets/images/bg-card.png"><a class="inner-box" href="">
+              <div class="py-[20px] px-[16px]">
+                <div class="inner-image w-[116px]"><img src="assets/images/demo/demo-1.png"></div>
+                <h3 class="font-[700] text-[18px] text-[#121212] text-center line-clamp-2 ">Frontend Engineer (ReactJS)</h3>
+                <div class="font-[400] text-[14px] text-[#121212] text-center mb-[6px]">LG CNS Việt Nam</div>
+                <div class="font-[600] text-[16px] text-[#0088FF] text-center mb-[12px]">1.000$ - 1.500$</div>
+                    <div class="font-[400] text-[14px] text-[#121212] text-center mb-[6px] undefined"><i class="fa-solid fa-user-tie mr-[4px]"></i>Fresher </div>
+                    <div class="font-[400] text-[14px] text-[#121212] text-center mb-[6px] undefined"><i class="fa-solid fa-briefcase mr-[4px]"></i>Tại văn phòng </div>
+                    <div class="font-[400] text-[14px] text-[#121212] text-center mb-[6px] undefined"><i class="fa-solid fa-location-dot mr-[4px]"></i>Ha Noi </div>
+                <div class="flex flex-wrap gap-[8px] justify-center items-center mt-[13px]">
+                      <div class="border-[1px] border-[#DEDEDE] rounded-[20px] py-[6px] px-[16px] font-[400] text-[12px] text-[#414042]">ReactJS</div>
+                      <div class="border-[1px] border-[#DEDEDE] rounded-[20px] py-[6px] px-[16px] font-[400] text-[12px] text-[#414042]">NextJS</div>
+                      <div class="border-[1px] border-[#DEDEDE] rounded-[20px] py-[6px] px-[16px] font-[400] text-[12px] text-[#414042]">Javascript</div>
+                </div>
+              </div></a></div>
+        </div>
+        <select class="border border-[#DEDEDE] bg-white rounded-[8px] py-[12px] px-[18px] font-[400] text-[16px] text-[#414042]">
+          <option value="">Trang 1</option>
+          <option value="">Trang 2</option>
+          <option value="">Trang 3</option>
+        </select>
+      </div>
+    </div>
+    <!--Footer -->
+    <footer class="bg-[#000065] py-[24px]">
+      <div class="contain">
+        <div class="text-center font-[800] text-[28px] text-white mb-[10px]">28.ITJobs</div>
+        <div class="text-center font-[400] text-[14px] text-[#A6A6A6]">Copyright © 28.ITJobs</div>
+      </div>
+    </footer>
+    <!--End footer-->
+  </body>
+</html>
