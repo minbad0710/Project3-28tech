@@ -1,0 +1,36 @@
+extends ../layouts/default.pug
+include ../mixins/tag.pug
+include ../mixins/card.pug
+block title
+  title Chi tiết công ty
+
+block main
+  div(class = "pt-[30px] pb-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] rounded-[8px] px-[20px] py-[20px] mb-[20px]")
+        div(class = "flex gap-[16px] mb-[20px] sm:flex-nowrap flex-wrap")
+          img(src = "assets/images/demo/demo-5.png" class = "rounded-[4px] w-[100px] aspect-[1/1] object-contain")
+          div(class = "sm:flex-1")
+            div(class = "font-[700] text-[28px] text-[#121212] mb-[10px]") LG CNS Việt Nam
+            div(class = "font-[400] text-[14px] text-[#121212]") <i class="fa-solid fa-location-dot mr-[4px]"></i> Tầng 15, tòa Keangnam Landmark 72, Mễ Trì, Nam Tu Liem, Ha Noi
+        
+        div(class = "grid gap-[10px]")
+          +tag-4("Mô hình công ty:", "Sản phẩm", "justify-start gap-[5px]")
+          +tag-4("Quy mô công ty:", "151 - 300 nhân viên", "justify-start gap-[5px]")
+          +tag-4("Thời gian làm việc:", "Thứ 2 - Thứ 6", "justify-start gap-[5px]")
+          +tag-4("Làm việc ngoài giờ:", "Không có OT", "justify-start gap-[5px]")
+      
+      div(class = "border border-[#DEDEDE] bg-white py-[20px] px-[20px] rounded-[8px] mb-[30px]") 
+        p(class = "") Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto explicabo et inventore aut corporis suscipit cupiditate quas fugit labore. Mollitia accusamus ex veniam nemo maiores debitis cumque reiciendis deleniti impedit.
+
+
+      div(class = "font-[700] text-[28px] text-[#121212] ")
+        h2(class = "") Công ty có 6 việc làm
+        div(class = "grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[20px] mt-[20px]")
+          +card-job()
+          +card-job()
+          +card-job()
+          +card-job()
+          +card-job()
+          +card-job()
+          

@@ -1,4 +1,19 @@
-mixin form-group(name, id, label, typeInput="text")
-  div(class="")
+mixin input-group(name, id, label, typeInput="text", className)
+  div(class= className)
     label(for=id class="font-[500] text-[14px] text-black mb-[5px] block") #{label}
     input(type=typeInput name=name id=id class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full")
+mixin select-group(name, id, label, optionList, className)
+  div(class = className)
+    label(for=id class="font-[500] text-[14px] text-black mb-[5px] block") #{label}
+    select(type=typeInput name=name id=id class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full")
+      each option in optionList
+        option(value=option.value) #{option.label}
+
+mixin textarea-group(name, id, label, className)
+  div(class= className)
+    label(for=id class="font-[500] text-[14px] text-black mb-[5px] block") #{label}
+    textarea(name=name id=id class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full h-[350px]")
+
+mixin button-group(text, className = "block w-full")
+  div(class = "")
+    button(class = `text-center cursor-pointer bg-[#0088FF] rounded-[4px] py-[14px] text-white font-[700] text-[16px] ${className}`)  #{text}

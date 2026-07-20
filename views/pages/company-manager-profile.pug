@@ -1,0 +1,42 @@
+extends ../layouts/default.pug 
+include ../mixins/form-group.pug
+block title
+  title Thông tin công ty
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] bg-white rounded-[8px] p-[20px]") 
+        h1(class = "font-[700] text-[20px] text-[#000000] mb-[20px]") Thông tin công ty
+        form(class = "grid sm:grid-cols-2 grid-cols-1 gap-x-[20px] gap-y-[15px]")
+          +input-group("companyName", "companyName", "Tên công ty *", "text", "sm:col-span-2")
+          +input-group("logo", "logo", "Logo", "file", "sm:col-span-2")
+          +select-group(
+            "city" , 
+            "city", 
+            "Thành phố", 
+            [
+              {
+                value: "id-ha-noi",
+                label: "Hà Nội"
+              },
+              {
+                value: "id-da-nang",
+                label: "Đà Nẵng"
+              },
+              {
+                value: "id-tp-hcm",
+                label: "Hồ Chí Minh"
+              }
+            ]
+          )
+          +input-group("address", "address", "Địa chỉ", "text")
+          +input-group("companyModel", "companyModel", "Mô hình công ty", "text")
+          +input-group("companyEmployees", "companyEmployees", "Quy mô công ty", "text")
+          +input-group("workingTime", "workingTime", "Thời gian làm việc", "text")
+          +input-group("workOvertime", "workOvertime", "Làm việc ngoài giờ", "text")
+          +input-group("email", "email", "Email *", "email")
+          +input-group("phone", "phone", "Số điện thoại *", "text")
+          +textarea-group("description", "description", "Mô tả chi tiết", "sm:col-span-2")
+          +button-group("Cập nhật", "inline-block w-[115px] sm:col-span-2")
+

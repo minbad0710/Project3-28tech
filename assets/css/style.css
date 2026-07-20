@@ -136,3 +136,30 @@ html{
 }
 
 /* End card item */
+/* Box Account */
+.box-account{
+    position : relative;
+}
+.box-account ul{
+    position : absolute;
+    top : 100%;
+    right : 0;
+    background-color : #000065;
+    width : 200px;
+    flex-direction : column;
+    gap : 0px;
+    display : none;
+}
+
+.box-account:hover ul{
+    display : flex;
+}
+
+.box-account ul li{
+    padding : 6px 16px;
+}
+
+.box-account ul li:hover{
+    background-color : #000096;
+}
+/* End box account */

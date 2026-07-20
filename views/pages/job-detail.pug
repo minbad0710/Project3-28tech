@@ -7,17 +7,17 @@ block title
 block main
   div(class = "pt-[30px] pb-[60px]")
     .contain 
-      div(class = "grid grid-cols-[770fr_395fr] gap-[20px]")
+      div(class = "grid grid-cols-1 lg:grid-cols-[770fr_395fr] gap-[20px]")
 
         //Left
         div(class = "")
           div(class = "border border-[#DEDEDE] bg-white py-[20px] px-[20px] rounded-[8px] mb-[20px]")
-            h1(class = "font-[700] text-[28px] text-[#121212] mb-[10px]") Front End Developer ( Javascript, ReactJS)
+            h1(class = "font-[700] text-[24px] sm:text-[28px] text-[#121212] mb-[10px]") Front End Developer ( Javascript, ReactJS)
             div(class = "font-[400] text-[16px] text-[#414042] mb-[10px]") LG CNS Việt Nam
-            div(class = "font-[700] text-[20px] text-[#0088FF] mb-[20px]") 1.000$ - 1.500$
+            div(class = "font-[700] text-[20px] text-[#0088FF] sm:mb-[20px] mb-[10px]") 1.000$ - 1.500$
             a(href = "#boxApply" class = "text-center block bg-[#0088FF] rounded-[4px] py-[14px] text-white font-[700] text-[16px] mb-[20px]") Ứng tuyển
 
-            div(class = "grid grid-cols-3 gap-[16px] mb-[20px]")
+            div(class = "grid grid-cols-3 sm:gap-[16px] gap-[8px] mb-[20px]")
               img(src = "assets/images/demo/demo-2.png" class = "rounded-[4px] w-full object-cover aspect-[232/145]")
               img(src = "assets/images/demo/demo-3.png" class = "rounded-[4px] w-full object-cover aspect-[232/145]")
               img(src = "assets/images/demo/demo-4.png" class = "rounded-[4px] w-full object-cover aspect-[232/145]")
@@ -33,14 +33,14 @@ block main
           div(class = "border border-[#DEDEDE] bg-white py-[20px] px-[20px] rounded-[8px] mb-[20px]") 
             p(class = "") Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto explicabo et inventore aut corporis suscipit cupiditate quas fugit labore. Mollitia accusamus ex veniam nemo maiores debitis cumque reiciendis deleniti impedit.
 
-          div(id = "boxApply" class = "border border-[#DEDEDE] bg-white py-[20px] px-[20px] rounded-[8px] mb-[20px]")
+          div(id = "boxApply" class = "border border-[#DEDEDE] bg-white py-[20px] px-[20px] rounded-[8px]")
             h2(class = "font-[700] text-[20px] text-black mb-[20px]") Ứng tuyển ngay
             form(class = "grid gap-[15px] mb-[15px]")
-              +form-group("fullName", "fullName", "Họ tên *", "text")
-              +form-group("email", "email", "Email *", "email")
-              +form-group("phone", "phone", "Số điện thoại *", "text")
-              +form-group("fileCV", "fileCV", "File CV dạng PDF *", "file")
-            button(class = "text-center w-full cursor-pointer bg-[#0088FF] rounded-[4px] py-[14px] text-white font-[700] text-[16px] mb-[20px]") Gửi CV ứng tuyển
+              +input-group("fullName", "fullName", "Họ tên *", "text")
+              +input-group("email", "email", "Email *", "email")
+              +input-group("phone", "phone", "Số điện thoại *", "text")
+              +input-group("fileCV", "fileCV", "File CV dạng PDF *", "file")
+            +button-group("Gửi CV ứng tuyển")
             
 
         //Right
