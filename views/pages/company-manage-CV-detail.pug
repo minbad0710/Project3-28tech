@@ -1,0 +1,32 @@
+extends ../layouts/default.pug 
+include ../mixins/form-group.pug
+include ../mixins/tag.pug
+include ../mixins/button.pug
+block title
+  title Thông tin CV
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] bg-white rounded-[8px] p-[20px]") 
+        div(class = "mb-[20px] flex justify-between items-center flex-wrap gap-[20px]")
+          h1(class = "font-[700] text-[20px] text-[#000000]") Thông tin CV
+          +button-2("#", "Quay lại danh sách")
+        div(class = "grid gap-[10px]")
+          +tag-5("Họ tên:", "Lê Văn A")
+          +tag-5("Email:", "levana@gmail.com")
+          +tag-5("Số điện thoại:", "0123456789")
+          +tag-5("File CV:" )
+          div(class = "bg-[#D9D9D9] h-[736px]") Preview File CV dạng PDF tại đây
+      
+      div(class = "border border-[#DEDEDE] rounded-[8px] mt-[20px] p-[20px] bg-white")
+        h2(class = "font-[700] text-[20px] text-black mb-[20px]") Thông tin công việc
+        div(class = "grid gap-[10px] mb-[10px]")
+          +tag-5("Tên công việc:", "Frontend Engineer (ReactJS)")
+          +tag-5("Mức lương:", "1.000$ - 1.500$")
+          +tag-5("Cấp bậc:", "Fresher")
+          +tag-5("Hình thức làm việc:", "Tại văn phòng")
+          +tag-5("Công nghệ:", "HTML5, CSS3, Javascript, ReactJS")
+          +button-2("#", "Xem chi tiết công việc")
+
+

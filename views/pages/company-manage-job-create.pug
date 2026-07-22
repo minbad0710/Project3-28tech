@@ -1,0 +1,61 @@
+extends ../layouts/default.pug 
+include ../mixins/form-group.pug
+include ../mixins/button.pug
+block title
+  title Thêm mới công việc
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] bg-white rounded-[8px] p-[20px]") 
+        div(class = "mb-[20px] flex justify-between items-center flex-wrap gap-[20px]")
+          h1(class = "font-[700] text-[20px] text-[#000000]") Thêm mới công việc
+          +button-2("#", "Quay lại danh sách")
+        form(class = "grid sm:grid-cols-2 grid-cols-1 gap-x-[20px] gap-y-[15px]")
+          +input-group("title", "title", "Tên công việc *", "text", "sm:col-span-2")
+          +input-group("salaryMin", "salaryMin", "Mức lương tối thiểu ($)", "number")
+          +input-group("salaryMax", "salaryMax", "Mức lương tối đa ($)", "number")
+          +select-group(
+            "position" , 
+            "position", 
+            "Cấp bậc *", 
+            [
+              {
+                value: "id-intern",
+                label: "Intern"
+              },
+              {
+                value: "id-junior",
+                label: "Junior"
+              },
+              {
+                value: "id-senior",
+                label: "Senior"
+              }
+            ]
+          )
+          +select-group(
+            "workingFrom" , 
+            "workingFrom", 
+            "Hình thức làm việc *", 
+            [
+              {
+                value: "id-office",
+                label: "Office"
+              },
+              {
+                value: "id-remote",
+                label: "Remote"
+              },
+              {
+                value: "id-flexible",
+                label: "Flexible"
+              }
+            ]
+          )
+          +input-group("technology", "technology", "Các công nghệ", "text", "sm:col-span-2")
+          +input-group("images", "images", "Danh sách ảnh *", "file", "sm:col-span-2")
+          
+          +textarea-group("description", "description", "Mô tả chi tiết", "sm:col-span-2")
+          +button-group("Tạo mới", "inline-block w-[115px] sm:col-span-2")
+

@@ -1,0 +1,22 @@
+extends ../layouts/default.pug 
+include ../mixins/card.pug
+include ../mixins/pagination.pug
+block title
+  title Quản lý CV
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "mb-[20px] flex justify-between items-center flex-wrap gap-[20px]")
+        h1(class = "font-[700] sm:text-[28px] text-[24px] text-[#121212]") Quản lý CV
+      
+      div(class = "grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[20px] mb-[30px]")
+        +card-cv()
+        +card-cv()
+        +card-cv()
+        +card-cv()
+        +card-cv()
+        +card-cv()
+        
+        
+      +pagination()

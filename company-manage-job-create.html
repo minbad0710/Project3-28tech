@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thêm mới công việc</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style type="text/tailwindcss">
+  @theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1200px;
+  }
+</style>
+  </head>
+  <body>
+    <!--Header-->
+    <header class="bg-[#000071] py-[15px]">
+      <div class="contain"> 
+        <div class="flex justify-between items-center"><a class="font-[800] text-[20px] sm:text-[28px] text-white flex-1 lg:flex-0" href="">28.ITJobs</a>
+          <nav class="menu lg:block hidden">
+            <ul>
+              <li> <a href="">Việc Làm IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Việc làm IT theo kỹ năng</a><i class="fa-solid fa-angle-right"></i>
+                    <ul>
+                      <li><a href="">ReactJS</a></li>
+                      <li><a href="">NodeJS</a></li>
+                      <li><a href="">Javascript</a></li>
+                      <li><a href="">HTML5</a></li>
+                      <li><a href="">CSS3</a></li>
+                    </ul>
+                    <li> <a href="">Việc làm IT theo công ty</a><i class="fa-solid fa-angle-right"></i></li>
+                    <li> <a href="">Việc làm IT theo thành phố</a><i class="fa-solid fa-angle-right"></i></li>
+                  </li>
+                </ul>
+              </li>
+              <li> <a href="">Top Công Ty IT </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">FPT Software </a></li>
+                  <li><a href="">Techcombank</a></li>
+                  <li><a href="">MB Bank</a></li>
+                </ul>
+              </li>
+              <li> <a href="">Nhà Tuyển Dụng </a><i class="fa-solid fa-angle-down"></i>
+                <ul>
+                  <li><a href="">Đăng Nhập</a></li>
+                  <li><a href="">Đăng Ký</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+          <div class="font-[600] sm:text-[16px] text-[12px] text-white flex gap-[5px]">
+            <!--Chưa đăng nhập-->
+            <!--Đã đăng nhập-->
+            <div class="box-account">
+              <div>LG Elect...</div>
+              <ul> 
+                <li> <a href="#">Thông tin công ty</a></li>
+                <li> <a href="#">Quản lý công việc</a></li>
+                <li> <a href="#">Quản lý CV</a></li>
+                <li> <a href="#">Đăng xuất</a></li>
+              </ul>
+            </div>
+          </div>
+          <button class="text-white lg:hidden text-[22px] ml-[12px]"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+    <!--End Header-->
+    <div class="py-[60px]">
+      <div class="contain"> 
+        <div class="border border-[#DEDEDE] bg-white rounded-[8px] p-[20px]"> 
+          <div class="mb-[20px] flex justify-between items-center flex-wrap gap-[20px]">
+            <h1 class="font-[700] text-[20px] text-[#000000]">Thêm mới công việc</h1><a class="font-[400] text-[14px] text-[#0088FF] underline" href="#">Quay lại danh sách</a>
+          </div>
+          <form class="grid sm:grid-cols-2 grid-cols-1 gap-x-[20px] gap-y-[15px]">
+            <div class="sm:col-span-2">
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="title">Tên công việc *</label>
+              <input class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" type="text" name="title" id="title"/>
+            </div>
+            <div>
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="salaryMin">Mức lương tối thiểu ($)</label>
+              <input class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" type="number" name="salaryMin" id="salaryMin"/>
+            </div>
+            <div>
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="salaryMax">Mức lương tối đa ($)</label>
+              <input class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" type="number" name="salaryMax" id="salaryMax"/>
+            </div>
+            <div>
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="position">Cấp bậc *</label>
+              <select class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" name="position" id="position">
+                <option value="id-intern">Intern</option>
+                <option value="id-junior">Junior</option>
+                <option value="id-senior">Senior</option>
+              </select>
+            </div>
+            <div>
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="workingFrom">Hình thức làm việc *</label>
+              <select class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" name="workingFrom" id="workingFrom">
+                <option value="id-office">Office</option>
+                <option value="id-remote">Remote</option>
+                <option value="id-flexible">Flexible</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="technology">Các công nghệ</label>
+              <input class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" type="text" name="technology" id="technology"/>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="images">Danh sách ảnh *</label>
+              <input class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full" type="file" name="images" id="images"/>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="font-[500] text-[14px] text-black mb-[5px] block" for="description">Mô tả chi tiết</label>
+              <textarea class="border border-[#DEDEDE] bg-white rounded-[4px] py-[14px] px-[20px] font-[500] text-[14px] text-black w-full h-[350px]" name="description" id="description"></textarea>
+            </div>
+            <div>
+              <button class="text-center cursor-pointer bg-[#0088FF] rounded-[4px] py-[14px] text-white font-[700] text-[16px] inline-block w-[115px] sm:col-span-2"> Tạo mới</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!--Footer -->
+    <footer class="bg-[#000065] py-[24px]">
+      <div class="contain">
+        <div class="text-center font-[800] text-[28px] text-white mb-[10px]">28.ITJobs</div>
+        <div class="text-center font-[400] text-[14px] text-[#A6A6A6]">Copyright © 28.ITJobs</div>
+      </div>
+    </footer>
+    <!--End footer-->
+  </body>
+</html>

@@ -1,0 +1,18 @@
+extends ../layouts/default.pug 
+include ../mixins/form-group.pug
+block title
+  title Thông tin cá nhân
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] bg-white rounded-[8px] p-[20px]") 
+        h1(class = "font-[700] text-[20px] text-[#000000] mb-[20px]") Thông tin cá nhân
+        form(class = "grid sm:grid-cols-2 grid-cols-1 gap-x-[20px] gap-y-[15px]")
+          +input-group("fullName", "fullName", "Họ tên *", "text", "sm:col-span-2")
+          +input-group("avatar", "avatar", "Avatar", "file", "sm:col-span-2")
+          +input-group("email", "email", "Email *", "email")
+          +input-group("phone", "phone", "Số điện thoại *", "text")
+          +button-group("Cập nhật", "inline-block w-[115px] sm:col-span-2")
+    
+

@@ -59,3 +59,48 @@ mixin card-job-2()
         div(class = "flex flex-wrap gap-[12px] justify-center items-center mt-[20px]")
           +button-1("#", "bg-[#FFB200] text-black", "Sửa")
           +button-1("#", "bg-[#FF0000] text-white", "Xóa")
+
+mixin card-cv()
+  div(class = "card-item")
+    img(src = "assets/images/bg-card.png" class = "inner-bg")
+    div(class = "inner-box")
+      div(class = "py-[20px] px-[16px]")
+        h3(class = "font-[700] text-[18px] text-[#121212] text-center line-clamp-2 mb-[12px]") Frontend Engineer (ReactJS)
+        div(class = "font-[400] text-[14px] text-black text-center mb-[6px]") Ứng viên: <span class = "font-[700]">Lê Văn A<span>
+
+        +tag-2("fa-solid fa-envelope", "levana@gmail.com")
+        +tag-2("fa-solid fa-phone", "0123456789")
+      
+        div(class = "font-[600] text-[16px] text-[#0088FF] text-center mb-[6px] pt-[6px]") 1.000$ - 1.500$
+
+        +tag-2("fa-solid fa-user-tie", "Fresher")
+        +tag-2("fa-solid fa-briefcase", "Tại văn phòng")
+
+        +tag-2("fa-solid fa-eye", "Chưa xem")
+        +tag-2("fa-solid fa-circle-check", "Chưa duyệt")
+
+
+        div(class = "flex flex-wrap gap-[8px] justify-center items-center mt-[12px]")
+          +button-1("#","bg-[#0088FF] text-white", "Xem")
+          +button-1("#", "bg-[#9FDB7C] text-black", "Duyệt")
+          +button-1("#", "bg-[#FF5100] text-white", "Từ chối")
+          +button-1("#", "bg-[#FF0000] text-white", "Xóa")
+
+mixin card-cv-2()
+  div(class = "card-item")
+    img(src = "assets/images/bg-card.png" class = "inner-bg")
+    div(class = "inner-box")
+      div(class = "py-[20px] px-[16px]")
+        h3(class = "font-[700] text-[18px] text-[#121212] text-center line-clamp-2 mb-[12px]") Frontend Engineer (ReactJS)
+        div(class = "font-[400] text-[14px] text-black text-center mb-[6px]") Công ty: <span class = "font-[700]">Công ty ABC<span>
+      
+        div(class = "font-[600] text-[16px] text-[#0088FF] text-center mb-[6px]") 1.000$ - 1.500$
+
+        +tag-2("fa-solid fa-user-tie", "Fresher")
+        +tag-2("fa-solid fa-briefcase", "Tại văn phòng")
+        +tag-2("fa-solid fa-circle-check", "Chưa duyệt")
+
+
+        div(class = "flex flex-wrap gap-[8px] justify-center items-center mt-[12px]")
+          +button-1("#","bg-[#0088FF] text-white", "Xem")
+          +button-1("#", "bg-[#FF0000] text-white", "Xóa")

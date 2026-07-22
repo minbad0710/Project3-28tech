@@ -1,0 +1,17 @@
+extends ../layouts/default.pug 
+include ../mixins/form-group.pug
+block title
+  title Đăng ký (Nhà tuyển dụng)
+
+block main 
+  div(class = "py-[60px]")
+    .contain 
+      div(class = "border border-[#DEDEDE] bg-white rounded-[8px] px-[20px] py-[50px] max-w-[602px] mx-auto") 
+        h1(class = "font-[700] text-[20px] text-[#000000] mb-[20px] text-center") Đăng ký (Nhà tuyển dụng)
+        form(class = "grid gap-[15px]")
+          +input-group("companyName", "companyName", "Tên công ty *", "text")
+          +input-group("email", "email", "Email *", "email")
+          +input-group("password", "password", "Mật khẩu *", "password")
+          +button-group("Đăng ký")
+    
+

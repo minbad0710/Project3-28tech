@@ -14,3 +14,8 @@ mixin tag-4(text1, text2, className)
   div(class = `flex justify-between ${className}`)
     div(class = "font-[400] text-[16px] text-[#A6A6A6]") #{text1}
     div(class = "font-[400] text-[16px] text-[#121212]") #{text2}
+
+mixin tag-5(text1, text2)
+  div(class = "")
+    span #{text1}
+    b(class = "ml-[5px]") #{text2}
